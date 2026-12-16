@@ -1,0 +1,1405 @@
+[
+  {
+    "site_id": "OCC-BAK-001",
+    "island": "Pacific Remote Island Areas",
+    "lat": 0.206377,
+    "lon": -176.475906,
+    "photos_2023": [],
+    "photos_2026": [
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-BAK-001/IMG_4698.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-BAK-001/IMG_4699.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-BAK-001/IMG_4700.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-BAK-001/IMG_4701.JPG"
+    ]
+  },
+  {
+    "site_id": "OCC-BAK-003",
+    "island": "Pacific Remote Island Areas",
+    "lat": 0.205082,
+    "lon": -176.474519,
+    "photos_2023": [],
+    "photos_2026": [
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-BAK-003/IMG_4583.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-BAK-003/IMG_4590.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-BAK-003/IMG_4592.JPG"
+    ]
+  },
+  {
+    "site_id": "OCC-BAK-004",
+    "island": "Pacific Remote Island Areas",
+    "lat": 0.191567,
+    "lon": -176.456532,
+    "photos_2023": [],
+    "photos_2026": [
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-BAK-004/IMG_4300.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-BAK-004/IMG_4331.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-BAK-004/IMG_4338.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-BAK-004/IMG_4342.JPG"
+    ]
+  },
+  {
+    "site_id": "OCC-BAK-005",
+    "island": "Pacific Remote Island Areas",
+    "lat": 0.191604,
+    "lon": -176.46017,
+    "photos_2023": [],
+    "photos_2026": [
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-BAK-005/IMG_4350.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-BAK-005/IMG_4351.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-BAK-005/IMG_4352.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-BAK-005/IMG_4353.JPG"
+    ]
+  },
+  {
+    "site_id": "OCC-BAK-006",
+    "island": "Pacific Remote Island Areas",
+    "lat": 0.194114,
+    "lon": -176.467245,
+    "photos_2023": [],
+    "photos_2026": [
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-BAK-006/IMG_4395.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-BAK-006/IMG_4396.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-BAK-006/IMG_4397.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-BAK-006/IMG_4398.JPG"
+    ]
+  },
+  {
+    "site_id": "OCC-BAK-008",
+    "island": "Pacific Remote Island Areas",
+    "lat": 0.1884,
+    "lon": -176.479939,
+    "photos_2023": [],
+    "photos_2026": [
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-BAK-008/IMG_4105.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-BAK-008/IMG_4106.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-BAK-008/IMG_4107.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-BAK-008/IMG_4108.JPG"
+    ]
+  },
+  {
+    "site_id": "OCC-BAK-009",
+    "island": "Pacific Remote Island Areas",
+    "lat": 0.191671,
+    "lon": -176.488919,
+    "photos_2023": [],
+    "photos_2026": [
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-BAK-009/IMG_3968.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-BAK-009/IMG_3971.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-BAK-009/IMG_3972.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-BAK-009/IMG_3973.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-BAK-009/IMG_3974.JPG"
+    ]
+  },
+  {
+    "site_id": "OCC-BAK-010",
+    "island": "Pacific Remote Island Areas",
+    "lat": 0.191776,
+    "lon": -176.488723,
+    "photos_2023": [],
+    "photos_2026": [
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-BAK-010/IMG_4029.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-BAK-010/IMG_4070.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-BAK-010/IMG_4072.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-BAK-010/IMG_4073.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-BAK-010/IMG_4074.JPG"
+    ]
+  },
+  {
+    "site_id": "OCC-BAK-011",
+    "island": "Pacific Remote Island Areas",
+    "lat": 0.198612,
+    "lon": -176.484889,
+    "photos_2023": [],
+    "photos_2026": [
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-BAK-011/IMG_4760.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-BAK-011/IMG_4761.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-BAK-011/IMG_4762.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-BAK-011/IMG_4763.JPG"
+    ]
+  },
+  {
+    "site_id": "OCC-HOW-001",
+    "island": "Pacific Remote Island Areas",
+    "lat": 0.819811,
+    "lon": -176.616107,
+    "photos_2023": [],
+    "photos_2026": [
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-HOW-001/IMG_5203.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-HOW-001/IMG_5204.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-HOW-001/IMG_5205.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-HOW-001/IMG_5206.JPG"
+    ]
+  },
+  {
+    "site_id": "OCC-HOW-002",
+    "island": "Pacific Remote Island Areas",
+    "lat": 0.809381,
+    "lon": -176.61048,
+    "photos_2023": [],
+    "photos_2026": [
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-HOW-002/IMG_5267.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-HOW-002/IMG_5268.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-HOW-002/IMG_5269.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-HOW-002/IMG_5270.JPG"
+    ]
+  },
+  {
+    "site_id": "OCC-HOW-003",
+    "island": "Pacific Remote Island Areas",
+    "lat": 0.809293,
+    "lon": -176.610664,
+    "photos_2023": [],
+    "photos_2026": [
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-HOW-003/IMG_5319.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-HOW-003/IMG_5320.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-HOW-003/IMG_5321.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-HOW-003/IMG_5322.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-HOW-003/IMG_5323.JPG"
+    ]
+  },
+  {
+    "site_id": "OCC-HOW-004",
+    "island": "Pacific Remote Island Areas",
+    "lat": 0.80916,
+    "lon": -176.61098,
+    "photos_2023": [],
+    "photos_2026": [
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-HOW-004/IMG_5394.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-HOW-004/IMG_5395.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-HOW-004/IMG_5396.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-HOW-004/IMG_5397.JPG"
+    ]
+  },
+  {
+    "site_id": "OCC-HOW-005",
+    "island": "Pacific Remote Island Areas",
+    "lat": 0.798846,
+    "lon": -176.620292,
+    "photos_2023": [],
+    "photos_2026": [
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-HOW-005/IMG_4901.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-HOW-005/IMG_4902.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-HOW-005/IMG_4903.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-HOW-005/IMG_4904.JPG"
+    ]
+  },
+  {
+    "site_id": "OCC-HOW-006",
+    "island": "Pacific Remote Island Areas",
+    "lat": 0.806529,
+    "lon": -176.621573,
+    "photos_2023": [],
+    "photos_2026": [
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-HOW-006/IMG_4991.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-HOW-006/IMG_4992.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-HOW-006/IMG_4993.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-HOW-006/IMG_4994.JPG"
+    ]
+  },
+  {
+    "site_id": "OCC-HOW-007",
+    "island": "Pacific Remote Island Areas",
+    "lat": 0.806548,
+    "lon": -176.621505,
+    "photos_2023": [],
+    "photos_2026": [
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-HOW-007/IMG_5034.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-HOW-007/IMG_5035.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-HOW-007/IMG_5036.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-HOW-007/IMG_5037.JPG"
+    ]
+  },
+  {
+    "site_id": "OCC-HOW-008",
+    "island": "Pacific Remote Island Areas",
+    "lat": 0.80656,
+    "lon": -176.62135,
+    "photos_2023": [],
+    "photos_2026": [
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-HOW-008/IMG_5078.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-HOW-008/IMG_5079.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-HOW-008/IMG_5080.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-HOW-008/IMG_5081.JPG"
+    ]
+  },
+  {
+    "site_id": "OCC-HOW-009",
+    "island": "Pacific Remote Island Areas",
+    "lat": 0.81485,
+    "lon": -176.62393,
+    "photos_2023": [],
+    "photos_2026": [
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-HOW-009/IMG_5514.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-HOW-009/IMG_5515.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-HOW-009/IMG_5517.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-HOW-009/IMG_5520.JPG"
+    ]
+  },
+  {
+    "site_id": "OCC-JAR-001",
+    "island": "Pacific Remote Island Areas",
+    "lat": -0.36307,
+    "lon": -159.99115,
+    "photos_2023": [],
+    "photos_2026": [
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-JAR-001/IMG_3216.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-JAR-001/IMG_3217.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-JAR-001/IMG_3218.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-JAR-001/IMG_3219.JPG"
+    ]
+  },
+  {
+    "site_id": "OCC-JAR-003",
+    "island": "Pacific Remote Island Areas",
+    "lat": -0.3677647,
+    "lon": -159.9787899,
+    "photos_2023": [],
+    "photos_2026": [
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-JAR-003/IMG_3061.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-JAR-003/IMG_3062.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-JAR-003/IMG_3063.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-JAR-003/IMG_3064.JPG"
+    ]
+  },
+  {
+    "site_id": "OCC-JAR-004",
+    "island": "Pacific Remote Island Areas",
+    "lat": -0.375096,
+    "lon": -159.9722853,
+    "photos_2023": [],
+    "photos_2026": [
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-JAR-004/IMG_3157.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-JAR-004/IMG_3158.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-JAR-004/IMG_3159.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-JAR-004/IMG_3190.JPG"
+    ]
+  },
+  {
+    "site_id": "OCC-JAR-005",
+    "island": "Pacific Remote Island Areas",
+    "lat": -0.375091,
+    "lon": -159.9724536,
+    "photos_2023": [],
+    "photos_2026": [
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-JAR-005/IMG_3319.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-JAR-005/IMG_3320.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-JAR-005/IMG_3321.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-JAR-005/IMG_3322.JPG"
+    ]
+  },
+  {
+    "site_id": "OCC-JAR-006",
+    "island": "Pacific Remote Island Areas",
+    "lat": -0.3739427,
+    "lon": -159.9833669,
+    "photos_2023": [],
+    "photos_2026": [
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-JAR-006/IMG_3108.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-JAR-006/IMG_3109.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-JAR-006/IMG_3110.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-JAR-006/IMG_3112.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-JAR-006/IMG_3113.JPG"
+    ]
+  },
+  {
+    "site_id": "OCC-JAR-007",
+    "island": "Pacific Remote Island Areas",
+    "lat": -0.382414,
+    "lon": -160.0029254,
+    "photos_2023": [],
+    "photos_2026": [
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-JAR-007/IMG_2889.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-JAR-007/IMG_2890.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-JAR-007/IMG_2891.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-JAR-007/IMG_2892.JPG"
+    ]
+  },
+  {
+    "site_id": "OCC-JAR-008",
+    "island": "Pacific Remote Island Areas",
+    "lat": -0.38234,
+    "lon": -160.00298,
+    "photos_2023": [],
+    "photos_2026": [
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-JAR-008/IMG_2938.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-JAR-008/IMG_2939.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-JAR-008/IMG_2940.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-JAR-008/IMG_2941.JPG"
+    ]
+  },
+  {
+    "site_id": "OCC-JAR-009",
+    "island": "Pacific Remote Island Areas",
+    "lat": -0.3815297,
+    "lon": -160.0028804,
+    "photos_2023": [],
+    "photos_2026": [
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-JAR-009/IMG_9264.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-JAR-009/IMG_9265.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-JAR-009/IMG_9266.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-JAR-009/IMG_9267.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-JAR-009/IMG_9268.JPG"
+    ]
+  },
+  {
+    "site_id": "OCC-JAR-012",
+    "island": "Pacific Remote Island Areas",
+    "lat": -0.368965,
+    "lon": -160.0082529,
+    "photos_2023": [],
+    "photos_2026": [
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-JAR-012/IMG_2791.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-JAR-012/IMG_2812.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-JAR-012/IMG_2814.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-JAR-012/IMG_2815.JPG"
+    ]
+  },
+  {
+    "site_id": "OCC-JAR-013",
+    "island": "Pacific Remote Island Areas",
+    "lat": -0.3689615,
+    "lon": -160.0081206,
+    "photos_2023": [],
+    "photos_2026": [
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-JAR-013/IMG_9084.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-JAR-013/IMG_9085.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-JAR-013/IMG_9086.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-JAR-013/IMG_9087.JPG"
+    ]
+  },
+  {
+    "site_id": "OCC-JAR-014",
+    "island": "Pacific Remote Island Areas",
+    "lat": -0.3690618,
+    "lon": -160.0079604,
+    "photos_2023": [],
+    "photos_2026": [
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-JAR-014/IMG_9120.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-JAR-014/IMG_9121.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-JAR-014/IMG_9122.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-JAR-014/IMG_9123.JPG"
+    ]
+  },
+  {
+    "site_id": "OCC-KIN-001",
+    "island": "Pacific Remote Island Areas",
+    "lat": 6.4393815,
+    "lon": -162.3878259,
+    "photos_2023": [],
+    "photos_2026": [
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-KIN-001/IMG_8643.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-KIN-001/IMG_8647.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-KIN-001/IMG_8648.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-KIN-001/IMG_8649.JPG"
+    ]
+  },
+  {
+    "site_id": "OCC-KIN-002",
+    "island": "Pacific Remote Island Areas",
+    "lat": 6.43883,
+    "lon": -162.38795,
+    "photos_2023": [],
+    "photos_2026": [
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-KIN-002/IMG_8762.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-KIN-002/IMG_8763.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-KIN-002/IMG_8764.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-KIN-002/IMG_8765.JPG"
+    ]
+  },
+  {
+    "site_id": "OCC-KIN-003",
+    "island": "Pacific Remote Island Areas",
+    "lat": 6.43727,
+    "lon": -162.3882109,
+    "photos_2023": [],
+    "photos_2026": [
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-KIN-003/IMG_8860.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-KIN-003/IMG_8861.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-KIN-003/IMG_8862.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-KIN-003/IMG_8863.JPG"
+    ]
+  },
+  {
+    "site_id": "OCC-KIN-005",
+    "island": "Pacific Remote Island Areas",
+    "lat": 6.39252,
+    "lon": -162.3421,
+    "photos_2023": [],
+    "photos_2026": [
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-KIN-005/IMG_8511.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-KIN-005/IMG_8512.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-KIN-005/IMG_8513.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-KIN-005/IMG_8514.JPG"
+    ]
+  },
+  {
+    "site_id": "OCC-KIN-006",
+    "island": "Pacific Remote Island Areas",
+    "lat": 6.38183,
+    "lon": -162.34641,
+    "photos_2023": [],
+    "photos_2026": [
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-KIN-006/IMG_8604.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-KIN-006/IMG_8605.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-KIN-006/IMG_8606.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-KIN-006/IMG_8607.JPG"
+    ]
+  },
+  {
+    "site_id": "OCC-KIN-008",
+    "island": "Pacific Remote Island Areas",
+    "lat": 6.38213,
+    "lon": -162.38403,
+    "photos_2023": [],
+    "photos_2026": [
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-KIN-008/IMG_8383.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-KIN-008/IMG_8384.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-KIN-008/IMG_8385.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-KIN-008/IMG_8386.JPG"
+    ]
+  },
+  {
+    "site_id": "OCC-KIN-009",
+    "island": "Pacific Remote Island Areas",
+    "lat": 6.38221,
+    "lon": -162.38397,
+    "photos_2023": [],
+    "photos_2026": [
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-KIN-009/IMG_8424.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-KIN-009/IMG_8425.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-KIN-009/IMG_8426.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-KIN-009/IMG_8427.JPG"
+    ]
+  },
+  {
+    "site_id": "OCC-KIN-010",
+    "island": "Pacific Remote Island Areas",
+    "lat": 6.3827186,
+    "lon": -162.3843387,
+    "photos_2023": [],
+    "photos_2026": [
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-KIN-010/IMG_8466.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-KIN-010/IMG_8467.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-KIN-010/IMG_8468.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-KIN-010/IMG_8469.JPG"
+    ]
+  },
+  {
+    "site_id": "OCC-KIN-012",
+    "island": "Pacific Remote Island Areas",
+    "lat": 6.41873,
+    "lon": -162.43892,
+    "photos_2023": [],
+    "photos_2026": [
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-KIN-012/IMG_2618.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-KIN-012/IMG_2619.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-KIN-012/IMG_2620.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-KIN-012/IMG_2621.JPG"
+    ]
+  },
+  {
+    "site_id": "OCC-KIN-013",
+    "island": "Pacific Remote Island Areas",
+    "lat": 6.41778,
+    "lon": -162.43811,
+    "photos_2023": [],
+    "photos_2026": [
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-KIN-013/IMG_2686.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-KIN-013/IMG_2687.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-KIN-013/IMG_2688.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-KIN-013/IMG_2689.JPG"
+    ]
+  },
+  {
+    "site_id": "OCC-KIN-014",
+    "island": "Pacific Remote Island Areas",
+    "lat": 6.40219,
+    "lon": -162.38564,
+    "photos_2023": [],
+    "photos_2026": [
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-KIN-014/IMG_8834.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-KIN-014/IMG_8835.JPG"
+    ]
+  },
+  {
+    "site_id": "OCC-OFU-001",
+    "island": "American Samoa",
+    "lat": -14.15695,
+    "lon": -169.67422,
+    "photos_2023": [],
+    "photos_2026": [
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-OFU-001/IMG_1619.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-OFU-001/IMG_1620.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-OFU-001/IMG_1621.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-OFU-001/IMG_1622.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-OFU-001/IMG_1623.JPG"
+    ]
+  },
+  {
+    "site_id": "OCC-OFU-002",
+    "island": "American Samoa",
+    "lat": -14.157622,
+    "lon": -169.674219,
+    "photos_2023": [],
+    "photos_2026": [
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-OFU-002/IMG_2331.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-OFU-002/IMG_2332.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-OFU-002/IMG_2333.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-OFU-002/IMG_2334.JPG"
+    ]
+  },
+  {
+    "site_id": "OCC-OFU-003",
+    "island": "American Samoa",
+    "lat": -14.15863,
+    "lon": -169.67409,
+    "photos_2023": [],
+    "photos_2026": [
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-OFU-003/IMG_2432.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-OFU-003/IMG_2433.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-OFU-003/IMG_2434.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-OFU-003/IMG_2435.JPG"
+    ]
+  },
+  {
+    "site_id": "OCC-OFU-008",
+    "island": "American Samoa",
+    "lat": -14.180857,
+    "lon": -169.652042,
+    "photos_2023": [],
+    "photos_2026": [
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-OFU-008/IMG_2803.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-OFU-008/IMG_2804.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-OFU-008/IMG_2805.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-OFU-008/IMG_2806.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-OFU-008/IMG_2807.JPG"
+    ]
+  },
+  {
+    "site_id": "OCC-OFU-009",
+    "island": "American Samoa",
+    "lat": -14.180579,
+    "lon": -169.652067,
+    "photos_2023": [],
+    "photos_2026": [
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-OFU-009/IMG_2916.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-OFU-009/IMG_2917.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-OFU-009/IMG_2918.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-OFU-009/IMG_2919.JPG"
+    ]
+  },
+  {
+    "site_id": "OCC-OFU-010",
+    "island": "American Samoa",
+    "lat": -14.18025,
+    "lon": -169.652244,
+    "photos_2023": [],
+    "photos_2026": [
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-OFU-010/IMG_2869.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-OFU-010/IMG_2870.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-OFU-010/IMG_2871.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-OFU-010/IMG_2872.JPG"
+    ]
+  },
+  {
+    "site_id": "OCC-OFU-011",
+    "island": "American Samoa",
+    "lat": -14.1777064,
+    "lon": -169.6526241,
+    "photos_2023": [],
+    "photos_2026": [
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-OFU-011/IMG_2706.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-OFU-011/IMG_2707.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-OFU-011/IMG_2708.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-OFU-011/IMG_2709.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-OFU-011/IMG_2710.JPG"
+    ]
+  },
+  {
+    "site_id": "OCC-OFU-013",
+    "island": "American Samoa",
+    "lat": -14.175591,
+    "lon": -169.683453,
+    "photos_2023": [],
+    "photos_2026": [
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-OFU-013/IMG_2975.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-OFU-013/IMG_2976.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-OFU-013/IMG_2977.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-OFU-013/IMG_2978.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-OFU-013/IMG_2979.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-OFU-013/IMG_2980.JPG"
+    ]
+  },
+  {
+    "site_id": "OCC-OFU-014",
+    "island": "American Samoa",
+    "lat": -14.17419,
+    "lon": -169.681927,
+    "photos_2023": [],
+    "photos_2026": [
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-OFU-014/IMG_2489.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-OFU-014/IMG_2490.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-OFU-014/IMG_2491.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-OFU-014/IMG_2492.JPG"
+    ]
+  },
+  {
+    "site_id": "OCC-PAL-002",
+    "island": "Pacific Remote Island Areas",
+    "lat": 5.89748,
+    "lon": -162.07832,
+    "photos_2023": [],
+    "photos_2026": [
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-PAL-002/IMG_7845.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-PAL-002/IMG_7846.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-PAL-002/IMG_7847.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-PAL-002/IMG_7848.JPG"
+    ]
+  },
+  {
+    "site_id": "OCC-PAL-004",
+    "island": "Pacific Remote Island Areas",
+    "lat": 5.8969369,
+    "lon": -162.0778807,
+    "photos_2023": [],
+    "photos_2026": [
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-PAL-004/IMG_7894.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-PAL-004/IMG_7895.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-PAL-004/IMG_7896.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-PAL-004/IMG_7897.JPG"
+    ]
+  },
+  {
+    "site_id": "OCC-PAL-005",
+    "island": "Pacific Remote Island Areas",
+    "lat": 5.8761308,
+    "lon": -162.0019513,
+    "photos_2023": [],
+    "photos_2026": [
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-PAL-005/IMG_8324.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-PAL-005/IMG_8331.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-PAL-005/IMG_8332.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-PAL-005/IMG_8375.JPG"
+    ]
+  },
+  {
+    "site_id": "OCC-PAL-006",
+    "island": "Pacific Remote Island Areas",
+    "lat": 5.8756137,
+    "lon": -162.0038455,
+    "photos_2023": [],
+    "photos_2026": [
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-PAL-006/IMG_8268.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-PAL-006/IMG_8269.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-PAL-006/IMG_8270.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-PAL-006/IMG_8271.JPG"
+    ]
+  },
+  {
+    "site_id": "OCC-PAL-007",
+    "island": "Pacific Remote Island Areas",
+    "lat": 5.8635631,
+    "lon": -162.0306716,
+    "photos_2023": [],
+    "photos_2026": [
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-PAL-007/IMG_2015.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-PAL-007/IMG_2016.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-PAL-007/IMG_2017.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-PAL-007/IMG_2018.JPG"
+    ]
+  },
+  {
+    "site_id": "OCC-PAL-008",
+    "island": "Pacific Remote Island Areas",
+    "lat": 5.86383,
+    "lon": -162.03061,
+    "photos_2023": [],
+    "photos_2026": [
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-PAL-008/IMG_1968.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-PAL-008/IMG_1969.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-PAL-008/IMG_1970.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-PAL-008/IMG_1971.JPG"
+    ]
+  },
+  {
+    "site_id": "OCC-PAL-009",
+    "island": "Pacific Remote Island Areas",
+    "lat": 5.874505,
+    "lon": -162.0403518,
+    "photos_2023": [],
+    "photos_2026": [
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-PAL-009/IMG_2111.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-PAL-009/IMG_2112.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-PAL-009/IMG_2113.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-PAL-009/IMG_2114.JPG"
+    ]
+  },
+  {
+    "site_id": "OCC-PAL-011",
+    "island": "Pacific Remote Island Areas",
+    "lat": 5.86945,
+    "lon": -162.07533,
+    "photos_2023": [],
+    "photos_2026": [
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-PAL-011/IMG_7985.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-PAL-011/IMG_7986.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-PAL-011/IMG_7987.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-PAL-011/IMG_7988.JPG"
+    ]
+  },
+  {
+    "site_id": "OCC-PAL-012",
+    "island": "Pacific Remote Island Areas",
+    "lat": 5.8696061,
+    "lon": -162.0751069,
+    "photos_2023": [],
+    "photos_2026": [
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-PAL-012/IMG_8009.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-PAL-012/IMG_8010.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-PAL-012/IMG_8011.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-PAL-012/IMG_8012.JPG"
+    ]
+  },
+  {
+    "site_id": "OCC-PAL-013",
+    "island": "Pacific Remote Island Areas",
+    "lat": 5.8701393,
+    "lon": -162.0751176,
+    "photos_2023": [],
+    "photos_2026": [
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-PAL-013/IMG_8107.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-PAL-013/IMG_8108.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-PAL-013/IMG_8109.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-PAL-013/IMG_8110.JPG"
+    ]
+  },
+  {
+    "site_id": "OCC-PAL-016",
+    "island": "Pacific Remote Island Areas",
+    "lat": 5.8839799,
+    "lon": -162.1688913,
+    "photos_2023": [],
+    "photos_2026": [
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-PAL-016/IMG_2299.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-PAL-016/IMG_2300.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-PAL-016/IMG_2301.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-PAL-016/IMG_2302.JPG"
+    ]
+  },
+  {
+    "site_id": "OCC-PAL-017",
+    "island": "Pacific Remote Island Areas",
+    "lat": 5.88318,
+    "lon": -162.13321,
+    "photos_2023": [],
+    "photos_2026": [
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-PAL-017/IMG_7747.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-PAL-017/IMG_7748.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-PAL-017/IMG_7749.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-PAL-017/IMG_7750.JPG"
+    ]
+  },
+  {
+    "site_id": "OCC-PAL-018",
+    "island": "Pacific Remote Island Areas",
+    "lat": 5.88245,
+    "lon": -162.12136,
+    "photos_2023": [],
+    "photos_2026": [
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-PAL-018/IMG_7834.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-PAL-018/IMG_7837.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-PAL-018/IMG_7839.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-PAL-018/IMG_7840.JPG"
+    ]
+  },
+  {
+    "site_id": "OCC-PAL-021",
+    "island": "Pacific Remote Island Areas",
+    "lat": 5.8918899,
+    "lon": -162.12245,
+    "photos_2023": [],
+    "photos_2026": [
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-PAL-021/IMG_2212.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-PAL-021/IMG_2213.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-PAL-021/IMG_2214.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-PAL-021/IMG_2215.JPG"
+    ]
+  },
+  {
+    "site_id": "OCC-PAL-023",
+    "island": "Pacific Remote Island Areas",
+    "lat": 5.88602,
+    "lon": -162.08595,
+    "photos_2023": [],
+    "photos_2026": [
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-PAL-023/IMG_2161.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-PAL-023/IMG_2162.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-PAL-023/IMG_2163.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-PAL-023/IMG_2164.JPG"
+    ]
+  },
+  {
+    "site_id": "OCC-ROS-001",
+    "island": "American Samoa",
+    "lat": -14.538699,
+    "lon": -168.145709,
+    "photos_2023": [],
+    "photos_2026": [
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-ROS-001/IMG_1096.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-ROS-001/IMG_1097.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-ROS-001/IMG_1098.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-ROS-001/IMG_1099.JPG"
+    ]
+  },
+  {
+    "site_id": "OCC-ROS-002",
+    "island": "American Samoa",
+    "lat": -14.53881,
+    "lon": -168.145771,
+    "photos_2023": [],
+    "photos_2026": [
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-ROS-002/IMG_1145.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-ROS-002/IMG_1146.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-ROS-002/IMG_1147.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-ROS-002/IMG_1148.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-ROS-002/IMG_1149.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-ROS-002/IMG_1150.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-ROS-002/IMG_1151.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-ROS-002/IMG_1152.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-ROS-002/IMG_1153.JPG"
+    ]
+  },
+  {
+    "site_id": "OCC-ROS-003",
+    "island": "American Samoa",
+    "lat": -14.539002,
+    "lon": -168.14607,
+    "photos_2023": [],
+    "photos_2026": [
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-ROS-003/IMG_1200.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-ROS-003/IMG_1201.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-ROS-003/IMG_1202.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-ROS-003/IMG_1203.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-ROS-003/IMG_1214.JPG"
+    ]
+  },
+  {
+    "site_id": "OCC-ROS-004",
+    "island": "American Samoa",
+    "lat": -14.539895,
+    "lon": -168.147897,
+    "photos_2023": [],
+    "photos_2026": [
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-ROS-004/IMG_1285.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-ROS-004/IMG_1286.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-ROS-004/IMG_1287.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-ROS-004/IMG_1288.JPG"
+    ]
+  },
+  {
+    "site_id": "OCC-ROS-009",
+    "island": "American Samoa",
+    "lat": -14.548681,
+    "lon": -168.168799,
+    "photos_2023": [],
+    "photos_2026": [
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-ROS-009/IMG_2562.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-ROS-009/IMG_2563.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-ROS-009/IMG_2564.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-ROS-009/IMG_2565.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-ROS-009/IMG_2567.JPG"
+    ]
+  },
+  {
+    "site_id": "OCC-ROS-010",
+    "island": "American Samoa",
+    "lat": -14.548665,
+    "lon": -168.168744,
+    "photos_2023": [],
+    "photos_2026": [
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-ROS-010/IMG_2501.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-ROS-010/IMG_2502.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-ROS-010/IMG_2503.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-ROS-010/IMG_2504.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-ROS-010/IMG_2505.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-ROS-010/IMG_2514.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-ROS-010/IMG_2515.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-ROS-010/IMG_2516.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-ROS-010/IMG_2517.JPG"
+    ]
+  },
+  {
+    "site_id": "OCC-ROS-011",
+    "island": "American Samoa",
+    "lat": -14.54864,
+    "lon": -168.168643,
+    "photos_2023": [],
+    "photos_2026": [
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-ROS-011/IMG_2627.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-ROS-011/IMG_2628.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-ROS-011/IMG_2629.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-ROS-011/IMG_2630.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-ROS-011/IMG_2631.JPG"
+    ]
+  },
+  {
+    "site_id": "OCC-ROS-012",
+    "island": "American Samoa",
+    "lat": -14.5483617,
+    "lon": -168.1644977,
+    "photos_2023": [],
+    "photos_2026": [
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-ROS-012/IMG_1418.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-ROS-012/IMG_1419.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-ROS-012/IMG_1420.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-ROS-012/IMG_1421.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-ROS-012/IMG_1422.JPG"
+    ]
+  },
+  {
+    "site_id": "OCC-ROS-017",
+    "island": "American Samoa",
+    "lat": -14.5513296,
+    "lon": -168.1602799,
+    "photos_2023": [],
+    "photos_2026": [
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-ROS-017/IMG_1512.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-ROS-017/IMG_1516.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-ROS-017/IMG_1517.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-ROS-017/IMG_1521.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-ROS-017/IMG_1526.JPG"
+    ]
+  },
+  {
+    "site_id": "OCC-SWA-002",
+    "island": "American Samoa",
+    "lat": -11.05252,
+    "lon": -171.06467,
+    "photos_2023": [],
+    "photos_2026": [
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-SWA-002/IMG_3147.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-SWA-002/IMG_3148.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-SWA-002/IMG_3149.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-SWA-002/IMG_3150.JPG"
+    ]
+  },
+  {
+    "site_id": "OCC-SWA-003",
+    "island": "American Samoa",
+    "lat": -11.05253,
+    "lon": -171.06474,
+    "photos_2023": [],
+    "photos_2026": [
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-SWA-003/IMG_3084.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-SWA-003/IMG_3085.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-SWA-003/IMG_3086.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-SWA-003/IMG_3087.JPG"
+    ]
+  },
+  {
+    "site_id": "OCC-SWA-004",
+    "island": "American Samoa",
+    "lat": -11.05263,
+    "lon": -171.06496,
+    "photos_2023": [],
+    "photos_2026": [
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-SWA-004/IMG_3193.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-SWA-004/IMG_3194.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-SWA-004/IMG_3195.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-SWA-004/IMG_3196.JPG"
+    ]
+  },
+  {
+    "site_id": "OCC-SWA-006",
+    "island": "American Samoa",
+    "lat": -11.05868,
+    "lon": -171.09114,
+    "photos_2023": [],
+    "photos_2026": [
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-SWA-006/IMG_3479.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-SWA-006/IMG_3480.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-SWA-006/IMG_3481.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-SWA-006/IMG_3482.JPG"
+    ]
+  },
+  {
+    "site_id": "OCC-SWA-007",
+    "island": "American Samoa",
+    "lat": -11.05861,
+    "lon": -171.09099,
+    "photos_2023": [],
+    "photos_2026": [
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-SWA-007/IMG_3430.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-SWA-007/IMG_3431.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-SWA-007/IMG_3432.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-SWA-007/IMG_3433.JPG"
+    ]
+  },
+  {
+    "site_id": "OCC-SWA-008",
+    "island": "American Samoa",
+    "lat": -11.05859,
+    "lon": -171.09102,
+    "photos_2023": [],
+    "photos_2026": [
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-SWA-008/IMG_3530.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-SWA-008/IMG_3531.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-SWA-008/IMG_3532.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-SWA-008/IMG_3533.JPG"
+    ]
+  },
+  {
+    "site_id": "OCC-TAU-001",
+    "island": "American Samoa",
+    "lat": -14.210865,
+    "lon": -169.440638,
+    "photos_2023": [],
+    "photos_2026": [
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-TAU-001/IMG_0389.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-TAU-001/IMG_0390.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-TAU-001/IMG_0391.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-TAU-001/IMG_0392.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-TAU-001/IMG_0393.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-TAU-001/IMG_0394.JPG"
+    ]
+  },
+  {
+    "site_id": "OCC-TAU-002",
+    "island": "American Samoa",
+    "lat": -14.211713,
+    "lon": -169.441015,
+    "photos_2023": [],
+    "photos_2026": [
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-TAU-002/IMG_0488.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-TAU-002/IMG_0489.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-TAU-002/IMG_0490.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-TAU-002/IMG_0491.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-TAU-002/IMG_0492.JPG"
+    ]
+  },
+  {
+    "site_id": "OCC-TAU-003",
+    "island": "American Samoa",
+    "lat": -14.21297,
+    "lon": -169.44188,
+    "photos_2023": [],
+    "photos_2026": [
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-TAU-003/IMG_0616.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-TAU-003/IMG_0617.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-TAU-003/IMG_0618.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-TAU-003/IMG_0619.JPG"
+    ]
+  },
+  {
+    "site_id": "OCC-TAU-004",
+    "island": "American Samoa",
+    "lat": -14.227181,
+    "lon": -169.418136,
+    "photos_2023": [],
+    "photos_2026": [
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-TAU-004/IMG_0942.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-TAU-004/IMG_0943.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-TAU-004/IMG_0944.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-TAU-004/IMG_0945.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-TAU-004/IMG_0946.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-TAU-004/IMG_0947.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-TAU-004/IMG_0949.JPG"
+    ]
+  },
+  {
+    "site_id": "OCC-TAU-006",
+    "island": "American Samoa",
+    "lat": -14.227244,
+    "lon": -169.418195,
+    "photos_2023": [],
+    "photos_2026": [
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-TAU-006/IMG_1054.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-TAU-006/IMG_1055.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-TAU-006/IMG_1056.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-TAU-006/IMG_1057.JPG"
+    ]
+  },
+  {
+    "site_id": "OCC-TAU-010",
+    "island": "American Samoa",
+    "lat": -14.257412,
+    "lon": -169.501394,
+    "photos_2023": [],
+    "photos_2026": [
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-TAU-010/IMG_0706.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-TAU-010/IMG_0707.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-TAU-010/IMG_0708.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-TAU-010/IMG_0709.JPG"
+    ]
+  },
+  {
+    "site_id": "OCC-TAU-011",
+    "island": "American Samoa",
+    "lat": -14.257579,
+    "lon": -169.500962,
+    "photos_2023": [],
+    "photos_2026": [
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-TAU-011/IMG_0744.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-TAU-011/IMG_0745.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-TAU-011/IMG_0746.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-TAU-011/IMG_0747.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-TAU-011/IMG_0748.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-TAU-011/IMG_0749.JPG"
+    ]
+  },
+  {
+    "site_id": "OCC-TAU-012",
+    "island": "American Samoa",
+    "lat": -14.257372,
+    "lon": -169.500286,
+    "photos_2023": [],
+    "photos_2026": [
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-TAU-012/IMG_0835.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-TAU-012/IMG_0836.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-TAU-012/IMG_0837.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-TAU-012/IMG_0838.JPG"
+    ]
+  },
+  {
+    "site_id": "OCC-TUT-001",
+    "island": "American Samoa",
+    "lat": -14.244585,
+    "lon": -170.660163,
+    "photos_2023": [],
+    "photos_2026": [
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-TUT-001/IMG_0042.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-TUT-001/IMG_0043.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-TUT-001/IMG_0044.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-TUT-001/IMG_0045.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-TUT-001/IMG_0046.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-TUT-001/IMG_0047.JPG"
+    ]
+  },
+  {
+    "site_id": "OCC-TUT-002",
+    "island": "American Samoa",
+    "lat": -14.244767,
+    "lon": -170.66008,
+    "photos_2023": [],
+    "photos_2026": [
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-TUT-002/IMG_1715.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-TUT-002/IMG_1716.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-TUT-002/IMG_1717.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-TUT-002/IMG_1718.JPG"
+    ]
+  },
+  {
+    "site_id": "OCC-TUT-003",
+    "island": "American Samoa",
+    "lat": -14.245595,
+    "lon": -170.660451,
+    "photos_2023": [],
+    "photos_2026": [
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-TUT-003/IMG_1720.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-TUT-003/IMG_1721.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-TUT-003/IMG_1722.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-TUT-003/IMG_1723.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-TUT-003/IMG_1724.JPG"
+    ]
+  },
+  {
+    "site_id": "OCC-TUT-007",
+    "island": "American Samoa",
+    "lat": -14.285299,
+    "lon": -170.564028,
+    "photos_2023": [],
+    "photos_2026": [
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-TUT-007/IMG_2030.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-TUT-007/IMG_2031.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-TUT-007/IMG_2032.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-TUT-007/IMG_2033.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-TUT-007/IMG_2034.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-TUT-007/IMG_2035.JPG"
+    ]
+  },
+  {
+    "site_id": "OCC-TUT-008",
+    "island": "American Samoa",
+    "lat": -14.285366,
+    "lon": -170.563866,
+    "photos_2023": [],
+    "photos_2026": [
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-TUT-008/IMG_2206.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-TUT-008/IMG_2207.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-TUT-008/IMG_2212.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-TUT-008/IMG_2213.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-TUT-008/IMG_2215.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-TUT-008/IMG_2216.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-TUT-008/IMG_2217.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-TUT-008/IMG_2218.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-TUT-008/IMG_2219.JPG"
+    ]
+  },
+  {
+    "site_id": "OCC-TUT-010",
+    "island": "American Samoa",
+    "lat": -14.288578,
+    "lon": -170.63446,
+    "photos_2023": [],
+    "photos_2026": [
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-TUT-010/IMG_1871.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-TUT-010/IMG_1872.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-TUT-010/IMG_1873.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-TUT-010/IMG_1874.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-TUT-010/IMG_1875.JPG"
+    ]
+  },
+  {
+    "site_id": "OCC-TUT-011",
+    "island": "American Samoa",
+    "lat": -14.288397,
+    "lon": -170.634552,
+    "photos_2023": [],
+    "photos_2026": [
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-TUT-011/IMG_1919.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-TUT-011/IMG_1920.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-TUT-011/IMG_1921.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-TUT-011/IMG_1922.JPG"
+    ]
+  },
+  {
+    "site_id": "OCC-TUT-016",
+    "island": "American Samoa",
+    "lat": -14.363344,
+    "lon": -170.763815,
+    "photos_2023": [],
+    "photos_2026": [
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-TUT-016/IMG_3922.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-TUT-016/IMG_3923.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-TUT-016/IMG_3924.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-TUT-016/IMG_3925.JPG"
+    ]
+  },
+  {
+    "site_id": "OCC-TUT-017",
+    "island": "American Samoa",
+    "lat": -14.363558,
+    "lon": -170.763188,
+    "photos_2023": [],
+    "photos_2026": [
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-TUT-017/IMG_3872.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-TUT-017/IMG_3873.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-TUT-017/IMG_3874.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-TUT-017/IMG_3875.JPG"
+    ]
+  },
+  {
+    "site_id": "OCC-TUT-018",
+    "island": "American Samoa",
+    "lat": -14.363168,
+    "lon": -170.763077,
+    "photos_2023": [],
+    "photos_2026": [
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-TUT-018/IMG_0106.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-TUT-018/IMG_0107.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-TUT-018/IMG_0108.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-TUT-018/IMG_0109.JPG"
+    ]
+  },
+  {
+    "site_id": "OCC-TUT-021",
+    "island": "American Samoa",
+    "lat": -14.294424,
+    "lon": -170.811971,
+    "photos_2023": [],
+    "photos_2026": [
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-TUT-021/IMG_0257.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-TUT-021/IMG_0258.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-TUT-021/IMG_0259.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-TUT-021/IMG_0260.JPG"
+    ]
+  },
+  {
+    "site_id": "OCC-TUT-022",
+    "island": "American Samoa",
+    "lat": -14.29461,
+    "lon": -170.81197,
+    "photos_2023": [],
+    "photos_2026": [
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-TUT-022/IMG_0295.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-TUT-022/IMG_0296.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-TUT-022/IMG_0297.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-TUT-022/IMG_0298.JPG"
+    ]
+  },
+  {
+    "site_id": "OCC-TUT-024",
+    "island": "American Samoa",
+    "lat": -14.294931,
+    "lon": -170.811957,
+    "photos_2023": [],
+    "photos_2026": [
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-TUT-024/IMG_0380.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-TUT-024/IMG_0381.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-TUT-024/IMG_0382.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-TUT-024/IMG_0383.JPG"
+    ]
+  },
+  {
+    "site_id": "OCC-TUT-026",
+    "island": "American Samoa",
+    "lat": -14.281461,
+    "lon": -170.724697,
+    "photos_2023": [],
+    "photos_2026": [
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-TUT-026/IMG_9828.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-TUT-026/IMG_9829.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-TUT-026/IMG_9830.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-TUT-026/IMG_9831.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-TUT-026/IMG_9832.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-TUT-026/IMG_9833.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-TUT-026/IMG_9834.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-TUT-026/IMG_9835.JPG"
+    ]
+  },
+  {
+    "site_id": "OCC-TUT-027",
+    "island": "American Samoa",
+    "lat": -14.281555,
+    "lon": -170.724616,
+    "photos_2023": [],
+    "photos_2026": [
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-TUT-027/IMG_9895.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-TUT-027/IMG_9896.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-TUT-027/IMG_9897.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-TUT-027/IMG_9898.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-TUT-027/IMG_9899.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-TUT-027/IMG_9900.JPG"
+    ]
+  },
+  {
+    "site_id": "OCC-TUT-063",
+    "island": "Tutuila",
+    "lat": -14.3292,
+    "lon": -170.83196,
+    "photos_2023": [],
+    "photos_2026": [
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-TUT-063/IMG_0194.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-TUT-063/IMG_0205.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-TUT-063/IMG_0206.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-TUT-063/IMG_0207.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-TUT-063/IMG_0208.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-TUT-063/IMG_0209.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-TUT-063/IMG_0210.JPG"
+    ]
+  },
+  {
+    "site_id": "OCC-TUT-064",
+    "island": "Tutuila",
+    "lat": -14.36102,
+    "lon": -170.78142,
+    "photos_2023": [],
+    "photos_2026": [
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-TUT-064/IMG_0156.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-TUT-064/IMG_0157.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-TUT-064/IMG_0158.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-TUT-064/IMG_0159.JPG",
+      "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/OCC-TUT-064/IMG_0160.JPG"
+    ]
+  }
+]
