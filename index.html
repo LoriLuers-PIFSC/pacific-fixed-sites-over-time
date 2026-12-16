@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>OCC Fixed Site Photo Comparison (2023 vs 2026)</title>
+  <title>OCC Fixed Site Photo Comparison (2018 vs 2023 vs 2026)</title>
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
   <style>
     :root {
@@ -13,8 +13,9 @@
       --text: #f8fafc;
       --muted: #94a3b8;
       --accent: #38bdf8;
-      --both: #22c55e;
-      --single: #eab308;
+      --all3: #22c55e;
+      --two: #38bdf8;
+      --one: #eab308;
     }
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
@@ -70,6 +71,18 @@
       border-radius: 6px;
       font-size: 0.85rem;
     }
+    .legend {
+      display: flex;
+      gap: 10px;
+      font-size: 0.72rem;
+      color: var(--muted);
+      padding-top: 2px;
+    }
+    .legend span {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+    }
     .site-list {
       overflow-y: auto;
       flex: 1;
@@ -93,7 +106,7 @@
     }
     .main-area {
       display: grid;
-      grid-template-rows: 52% 48%;
+      grid-template-rows: 50% 50%;
       overflow: hidden;
     }
     #map { width: 100%; height: 100%; z-index: 1; }
@@ -115,7 +128,7 @@
     }
     .comp-grid {
       display: grid;
-      grid-template-columns: 1fr 1fr;
+      grid-template-columns: repeat(3, 1fr);
       gap: 12px;
       padding: 12px;
       overflow-y: auto;
@@ -139,12 +152,12 @@
     }
     .photo-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+      grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
       gap: 8px;
     }
     .photo-grid img {
       width: 100%;
-      height: 130px;
+      height: 120px;
       object-fit: cover;
       border-radius: 6px;
       border: 1px solid var(--border);
@@ -158,12 +171,15 @@
       font-style: italic;
       padding: 12px 0;
     }
+    @media (max-width: 900px) {
+      .comp-grid { grid-template-columns: 1fr; }
+    }
   </style>
 </head>
 <body>
   <header>
     <h1>PRIA Fixed Site Photo Comparison</h1>
-    <span class="badge">ASRAMP 2023 vs. 2026</span>
+    <span class="badge">ASRAMP 2018 vs. 2023 vs. 2026</span>
   </header>
 
   <div class="layout">
@@ -173,6 +189,11 @@
         <select id="islandFilter">
           <option value="ALL">All Islands</option>
         </select>
+        <div class="legend">
+          <span><i class="dot" style="background:var(--all3)"></i> 3 yrs</span>
+          <span><i class="dot" style="background:var(--two)"></i> 2 yrs</span>
+          <span><i class="dot" style="background:var(--one)"></i> 1 yr</span>
+        </div>
       </div>
       <div class="site-list" id="siteList"></div>
     </aside>
@@ -187,7 +208,16 @@
         <div class="comp-grid">
           <div class="year-col">
             <div class="year-title">
-              <span>2023 Photos (PRIA_ASRAMP2023)</span>
+              <span>2018 (PRIA_ASRAMP2018)</span>
+              <span id="count2018" class="site-meta">0</span>
+            </div>
+            <div class="photo-grid" id="grid2018">
+              <div class="empty-msg">No site selected.</div>
+            </div>
+          </div>
+          <div class="year-col">
+            <div class="year-title">
+              <span>2023 (PRIA_ASRAMP2023)</span>
               <span id="count2023" class="site-meta">0</span>
             </div>
             <div class="photo-grid" id="grid2023">
@@ -196,7 +226,7 @@
           </div>
           <div class="year-col">
             <div class="year-title">
-              <span>2026 Photos (PRIA_ASRAMP2026)</span>
+              <span>2026 (PRIA_ASRAMP2026)</span>
               <span id="count2026" class="site-meta">0</span>
             </div>
             <div class="photo-grid" id="grid2026">
@@ -250,8 +280,16 @@
       Object.values(markers).forEach((m) => map.removeLayer(m));
 
       sites.forEach((site) => {
-        const hasBoth = site.photos_2023.length > 0 && site.photos_2026.length > 0;
-        const color = hasBoth ? "#22c55e" : "#eab308";
+        const p18 = site.photos_2018 || [];
+        const p23 = site.photos_2023 || [];
+        const p26 = site.photos_2026 || [];
+        const yearsCount =
+          (p18.length > 0 ? 1 : 0) +
+          (p23.length > 0 ? 1 : 0) +
+          (p26.length > 0 ? 1 : 0);
+
+        const color =
+          yearsCount === 3 ? "#22c55e" : yearsCount === 2 ? "#38bdf8" : "#eab308";
 
         // Map marker
         const marker = L.circleMarker([site.lat, site.lon], {
@@ -262,7 +300,9 @@
           fillOpacity: 0.9,
         }).addTo(map);
 
-        marker.bindTooltip(`${site.site_id} (${site.photos_2023.length} / ${site.photos_2026.length})`);
+        marker.bindTooltip(
+          `${site.site_id} (${p18.length} / ${p23.length} / ${p26.length})`
+        );
         marker.on("click", () => selectSite(site));
         markers[site.site_id] = marker;
 
@@ -275,7 +315,7 @@
             <div>${site.site_id}</div>
             <div class="site-meta">${site.island}</div>
           </div>
-          <span class="dot" style="background:${color}" title="${hasBoth ? 'Both years' : 'Single year'}"></span>
+          <span class="dot" style="background:${color}" title="${yearsCount} year(s) of photos"></span>
         `;
         item.addEventListener("click", () => {
           selectSite(site);
@@ -294,8 +334,9 @@
       document.getElementById("selectedStats").textContent =
         `${site.lat.toFixed(5)}, ${site.lon.toFixed(5)}`;
 
-      renderPhotoGrid("grid2023", "count2023", site.photos_2023);
-      renderPhotoGrid("grid2026", "count2026", site.photos_2026);
+      renderPhotoGrid("grid2018", "count2018", site.photos_2018 || []);
+      renderPhotoGrid("grid2023", "count2023", site.photos_2023 || []);
+      renderPhotoGrid("grid2026", "count2026", site.photos_2026 || []);
     }
 
     function renderPhotoGrid(gridId, countId, urls) {

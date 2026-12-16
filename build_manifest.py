@@ -5,6 +5,7 @@ import urllib.request
 from google.cloud import storage
 
 BUCKET_NAME = "nmfs_odp_pifsc"
+BASE_2018 = "PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2018_FIXED_photos/Site_photos/"
 BASE_2023 = "PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2023_FIXED_photos/Site_photos/"
 BASE_2026 = "PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/"
 PUBLIC_URL_BASE = f"https://storage.googleapis.com/{BUCKET_NAME}/"
@@ -81,12 +82,14 @@ def build_manifest():
     metadata = load_metadata_from_github(GITHUB_CSV_URL)
 
     client = storage.Client()
+    print("Scanning 2018 photos...")
+    photos_2018 = get_photos_by_site(client, BASE_2018)
     print("Scanning 2023 photos...")
     photos_2023 = get_photos_by_site(client, BASE_2023)
     print("Scanning 2026 photos...")
     photos_2026 = get_photos_by_site(client, BASE_2026)
 
-    all_sites = sorted(set(photos_2023.keys()) | set(photos_2026.keys()))
+    all_sites = sorted(set(photos_2018.keys()) | set(photos_2023.keys()) | set(photos_2026.keys()))
     manifest = []
     missing_coords = []
 
@@ -102,6 +105,7 @@ def build_manifest():
                 "island": meta["island"],
                 "lat": meta["lat"],
                 "lon": meta["lon"],
+                "photos_2018": sorted(photos_2018.get(site, [])),
                 "photos_2023": sorted(photos_2023.get(site, [])),
                 "photos_2026": sorted(photos_2026.get(site, [])),
             }
