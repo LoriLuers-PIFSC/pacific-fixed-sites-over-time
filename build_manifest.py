@@ -5,7 +5,7 @@ import urllib.request
 from google.cloud import storage
 
 BUCKET_NAME = "nmfs_odp_pifsc"
-BASE_2023 = "PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2023_FIXED_photos/Site_Photos/"
+BASE_2023 = "PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2023_FIXED_photos/Site_photos/"
 BASE_2026 = "PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/"
 PUBLIC_URL_BASE = f"https://storage.googleapis.com/{BUCKET_NAME}/"
 
