@@ -44,7 +44,7 @@
     }
     .layout {
       display: grid;
-      grid-template-columns: 280px 1fr;
+      grid-template-columns: 295px 1fr;
       flex: 1;
       overflow: hidden;
     }
@@ -62,7 +62,7 @@
       flex-direction: column;
       gap: 8px;
     }
-    input, select {
+    input[type="text"], select {
       width: 100%;
       padding: 8px 10px;
       background: var(--bg);
@@ -71,17 +71,69 @@
       border-radius: 6px;
       font-size: 0.85rem;
     }
+    .year-filters {
+      display: flex;
+      gap: 8px;
+      justify-content: space-between;
+      padding-top: 2px;
+    }
+    .year-filters label {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+      font-size: 0.74rem;
+      color: var(--text);
+      cursor: pointer;
+      user-select: none;
+    }
+    .year-filters input[type="checkbox"] {
+      accent-color: var(--accent);
+      cursor: pointer;
+    }
     .legend {
       display: flex;
       gap: 10px;
       font-size: 0.72rem;
       color: var(--muted);
       padding-top: 2px;
+      align-items: center;
     }
     .legend span {
       display: flex;
       align-items: center;
       gap: 4px;
+    }
+    .pills {
+      display: flex;
+      gap: 4px;
+    }
+    .pill {
+      font-size: 0.65rem;
+      font-weight: 700;
+      padding: 2px 5px;
+      border-radius: 4px;
+      border: 1px solid var(--border);
+      color: var(--muted);
+      opacity: 0.35;
+      font-style: normal;
+    }
+    .pill.active-18 {
+      background: #a855f7;
+      border-color: #a855f7;
+      color: #fff;
+      opacity: 1;
+    }
+    .pill.active-23 {
+      background: #38bdf8;
+      border-color: #38bdf8;
+      color: #0f172a;
+      opacity: 1;
+    }
+    .pill.active-26 {
+      background: #22c55e;
+      border-color: #22c55e;
+      color: #0f172a;
+      opacity: 1;
     }
     .site-list {
       overflow-y: auto;
@@ -98,12 +150,6 @@
     }
     .site-item:hover, .site-item.active { background: #334155; }
     .site-meta { font-size: 0.72rem; color: var(--muted); }
-    .dot {
-      width: 9px;
-      height: 9px;
-      border-radius: 50%;
-      display: inline-block;
-    }
     .main-area {
       display: grid;
       grid-template-rows: 50% 50%;
@@ -189,10 +235,15 @@
         <select id="islandFilter">
           <option value="ALL">All Islands</option>
         </select>
+        <div class="year-filters">
+          <label><input type="checkbox" id="filter2018" /> Has 2018</label>
+          <label><input type="checkbox" id="filter2023" /> Has 2023</label>
+          <label><input type="checkbox" id="filter2026" /> Has 2026</label>
+        </div>
         <div class="legend">
-          <span><i class="dot" style="background:var(--all3)"></i> 3 yrs</span>
-          <span><i class="dot" style="background:var(--two)"></i> 2 yrs</span>
-          <span><i class="dot" style="background:var(--one)"></i> 1 yr</span>
+          <span><i class="pill active-18">18</i> 2018</span>
+          <span><i class="pill active-23">23</i> 2023</span>
+          <span><i class="pill active-26">26</i> 2026</span>
         </div>
       </div>
       <div class="site-list" id="siteList"></div>
@@ -240,7 +291,6 @@
 
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
   <script>
-    // Initialize Leaflet map with Esri World Imagery satellite layer
     const map = L.map("map").setView([0.193, -176.479], 12);
     L.tileLayer(
       "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}",
@@ -254,7 +304,6 @@
       const res = await fetch("sites.json");
       allSites = await res.json();
 
-      // Populate island filter
       const islands = [...new Set(allSites.map((s) => s.island))].sort();
       const islandFilter = document.getElementById("islandFilter");
       islands.forEach((isl) => {
@@ -276,7 +325,6 @@
       const listEl = document.getElementById("siteList");
       listEl.innerHTML = "";
 
-      // Clear existing markers
       Object.values(markers).forEach((m) => map.removeLayer(m));
 
       sites.forEach((site) => {
@@ -291,7 +339,6 @@
         const color =
           yearsCount === 3 ? "#22c55e" : yearsCount === 2 ? "#38bdf8" : "#eab308";
 
-        // Map marker
         const marker = L.circleMarker([site.lat, site.lon], {
           radius: 7,
           fillColor: color,
@@ -306,7 +353,10 @@
         marker.on("click", () => selectSite(site));
         markers[site.site_id] = marker;
 
-        // Sidebar item
+        const pill18 = `<span class="pill ${p18.length > 0 ? "active-18" : ""}">18</span>`;
+        const pill23 = `<span class="pill ${p23.length > 0 ? "active-23" : ""}">23</span>`;
+        const pill26 = `<span class="pill ${p26.length > 0 ? "active-26" : ""}">26</span>`;
+
         const item = document.createElement("div");
         item.className = "site-item";
         item.dataset.id = site.site_id;
@@ -315,7 +365,9 @@
             <div>${site.site_id}</div>
             <div class="site-meta">${site.island}</div>
           </div>
-          <span class="dot" style="background:${color}" title="${yearsCount} year(s) of photos"></span>
+          <div class="pills" title="Photos: 2018 (${p18.length}), 2023 (${p23.length}), 2026 (${p26.length})">
+            ${pill18}${pill23}${pill26}
+          </div>
         `;
         item.addEventListener("click", () => {
           selectSite(site);
@@ -357,16 +409,26 @@
     function applyFilters() {
       const q = document.getElementById("searchInput").value.toLowerCase();
       const isl = document.getElementById("islandFilter").value;
-      const filtered = allSites.filter(
-        (s) =>
-          s.site_id.toLowerCase().includes(q) &&
-          (isl === "ALL" || s.island === isl)
-      );
+      const req18 = document.getElementById("filter2018").checked;
+      const req23 = document.getElementById("filter2023").checked;
+      const req26 = document.getElementById("filter2026").checked;
+
+      const filtered = allSites.filter((s) => {
+        const matchesText = s.site_id.toLowerCase().includes(q);
+        const matchesIsland = isl === "ALL" || s.island === isl;
+        const matches18 = !req18 || (s.photos_2018?.length || 0) > 0;
+        const matches23 = !req23 || (s.photos_2023?.length || 0) > 0;
+        const matches26 = !req26 || (s.photos_2026?.length || 0) > 0;
+        return matchesText && matchesIsland && matches18 && matches23 && matches26;
+      });
       renderSites(filtered);
     }
 
     document.getElementById("searchInput").addEventListener("input", applyFilters);
     document.getElementById("islandFilter").addEventListener("change", applyFilters);
+    document.getElementById("filter2018").addEventListener("change", applyFilters);
+    document.getElementById("filter2023").addEventListener("change", applyFilters);
+    document.getElementById("filter2026").addEventListener("change", applyFilters);
 
     init();
   </script>
