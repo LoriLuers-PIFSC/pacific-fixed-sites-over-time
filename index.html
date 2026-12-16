@@ -3,228 +3,13 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>OCC Fixed Site Photo Comparison (2018 vs 2023 vs 2026)</title>
+  <title>OCC Fixed Site Photo &amp; Ortho Comparison (2018 vs 2023 vs 2026)</title>
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
-  <style>
-    :root {
-      --bg: #0f172a;
-      --panel: #1e293b;
-      --border: #334155;
-      --text: #f8fafc;
-      --muted: #94a3b8;
-      --accent: #38bdf8;
-      --all3: #22c55e;
-      --two: #38bdf8;
-      --one: #eab308;
-    }
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      height: 100vh;
-      display: flex;
-      flex-direction: column;
-      overflow: hidden;
-    }
-    header {
-      background: var(--panel);
-      border-bottom: 1px solid var(--border);
-      padding: 12px 20px;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-    }
-    header h1 { font-size: 1.1rem; font-weight: 600; }
-    .badge {
-      font-size: 0.75rem;
-      background: #0284c7;
-      padding: 4px 10px;
-      border-radius: 999px;
-    }
-    .layout {
-      display: grid;
-      grid-template-columns: 295px 1fr;
-      flex: 1;
-      overflow: hidden;
-    }
-    .sidebar {
-      background: var(--panel);
-      border-right: 1px solid var(--border);
-      display: flex;
-      flex-direction: column;
-      overflow: hidden;
-    }
-    .controls {
-      padding: 12px;
-      border-bottom: 1px solid var(--border);
-      display: flex;
-      flex-direction: column;
-      gap: 8px;
-    }
-    input[type="text"], select {
-      width: 100%;
-      padding: 8px 10px;
-      background: var(--bg);
-      border: 1px solid var(--border);
-      color: var(--text);
-      border-radius: 6px;
-      font-size: 0.85rem;
-    }
-    .year-filters {
-      display: flex;
-      gap: 8px;
-      justify-content: space-between;
-      padding-top: 2px;
-    }
-    .year-filters label {
-      display: flex;
-      align-items: center;
-      gap: 4px;
-      font-size: 0.74rem;
-      color: var(--text);
-      cursor: pointer;
-      user-select: none;
-    }
-    .year-filters input[type="checkbox"] {
-      accent-color: var(--accent);
-      cursor: pointer;
-    }
-    .legend {
-      display: flex;
-      gap: 10px;
-      font-size: 0.72rem;
-      color: var(--muted);
-      padding-top: 2px;
-      align-items: center;
-    }
-    .legend span {
-      display: flex;
-      align-items: center;
-      gap: 4px;
-    }
-    .pills {
-      display: flex;
-      gap: 4px;
-    }
-    .pill {
-      font-size: 0.65rem;
-      font-weight: 700;
-      padding: 2px 5px;
-      border-radius: 4px;
-      border: 1px solid var(--border);
-      color: var(--muted);
-      opacity: 0.35;
-      font-style: normal;
-    }
-    .pill.active-18 {
-      background: #a855f7;
-      border-color: #a855f7;
-      color: #fff;
-      opacity: 1;
-    }
-    .pill.active-23 {
-      background: #38bdf8;
-      border-color: #38bdf8;
-      color: #0f172a;
-      opacity: 1;
-    }
-    .pill.active-26 {
-      background: #22c55e;
-      border-color: #22c55e;
-      color: #0f172a;
-      opacity: 1;
-    }
-    .site-list {
-      overflow-y: auto;
-      flex: 1;
-    }
-    .site-item {
-      padding: 10px 14px;
-      border-bottom: 1px solid var(--border);
-      cursor: pointer;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      font-size: 0.88rem;
-    }
-    .site-item:hover, .site-item.active { background: #334155; }
-    .site-meta { font-size: 0.72rem; color: var(--muted); }
-    .main-area {
-      display: grid;
-      grid-template-rows: 50% 50%;
-      overflow: hidden;
-    }
-    #map { width: 100%; height: 100%; z-index: 1; }
-    .comparison-panel {
-      background: var(--bg);
-      border-top: 2px solid var(--border);
-      display: flex;
-      flex-direction: column;
-      overflow: hidden;
-    }
-    .comp-header {
-      padding: 8px 16px;
-      background: var(--panel);
-      border-bottom: 1px solid var(--border);
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      font-size: 0.9rem;
-    }
-    .comp-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 12px;
-      padding: 12px;
-      overflow-y: auto;
-      flex: 1;
-    }
-    .year-col {
-      background: var(--panel);
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      padding: 10px;
-      display: flex;
-      flex-direction: column;
-      gap: 8px;
-    }
-    .year-title {
-      font-size: 0.85rem;
-      font-weight: 600;
-      color: var(--accent);
-      display: flex;
-      justify-content: space-between;
-    }
-    .photo-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
-      gap: 8px;
-    }
-    .photo-grid img {
-      width: 100%;
-      height: 120px;
-      object-fit: cover;
-      border-radius: 6px;
-      border: 1px solid var(--border);
-      cursor: pointer;
-      transition: transform 0.15s ease;
-    }
-    .photo-grid img:hover { transform: scale(1.03); border-color: var(--accent); }
-    .empty-msg {
-      color: var(--muted);
-      font-size: 0.82rem;
-      font-style: italic;
-      padding: 12px 0;
-    }
-    @media (max-width: 900px) {
-      .comp-grid { grid-template-columns: 1fr; }
-    }
-  </style>
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
   <header>
-    <h1>PRIA Fixed Site Photo Comparison</h1>
+    <h1>PRIA Fixed Site Photo &amp; Ortho Comparison</h1>
     <span class="badge">ASRAMP 2018 vs. 2023 vs. 2026</span>
   </header>
 
@@ -253,10 +38,24 @@
       <div id="map"></div>
       <section class="comparison-panel">
         <div class="comp-header">
-          <strong id="selectedTitle">Select a site on the map or list to compare photos</strong>
-          <span id="selectedStats" class="site-meta"></span>
+          <div class="header-left">
+            <strong id="selectedTitle">Select a site on the map or list</strong>
+            <span id="selectedStats" class="site-meta"></span>
+          </div>
+          <div class="header-controls">
+            <div class="view-toggle" id="modeToggle">
+              <button id="btnPhotos" class="active">Site Photos</button>
+              <button id="btnOrthos">Orthomosaics</button>
+            </div>
+            <div class="view-toggle" id="orthoLayoutToggle" style="display:none;">
+              <button id="btnGrid" class="active">Grid</button>
+              <button id="btnCrossfade">Crossfade</button>
+            </div>
+          </div>
         </div>
-        <div class="comp-grid">
+
+        <!-- 3-column grid (used for Site Photos and Ortho Grid) -->
+        <div class="comp-grid" id="gridView">
           <div class="year-col">
             <div class="year-title">
               <span>2018 (PRIA_ASRAMP2018)</span>
@@ -285,152 +84,24 @@
             </div>
           </div>
         </div>
+
+        <!-- Crossfade animation view (used for Orthomosaics -> Crossfade) -->
+        <div class="crossfade-view" id="crossfadeView">
+          <div class="crossfade-stage" id="crossfadeStage">
+            <span class="crossfade-year-badge" id="fadeYearBadge">—</span>
+            <div class="empty-msg" id="fadeEmpty">Select a site with orthomosaic thumbnails.</div>
+          </div>
+          <div class="crossfade-controls">
+            <button class="play-btn" id="playBtn">Play</button>
+            <input type="range" id="fadeSlider" min="0" max="100" value="0" step="0.5" />
+            <span class="fade-labels" id="fadeLabel">—</span>
+          </div>
+        </div>
       </section>
     </main>
   </div>
 
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
-  <script>
-    const map = L.map("map").setView([0.193, -176.479], 12);
-    L.tileLayer(
-      "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}",
-      { attribution: "Tiles &copy; Esri" }
-    ).addTo(map);
-
-    let allSites = [];
-    const markers = {};
-
-    async function init() {
-      const res = await fetch("sites.json");
-      allSites = await res.json();
-
-      const islands = [...new Set(allSites.map((s) => s.island))].sort();
-      const islandFilter = document.getElementById("islandFilter");
-      islands.forEach((isl) => {
-        const opt = document.createElement("option");
-        opt.value = isl;
-        opt.textContent = isl;
-        islandFilter.appendChild(opt);
-      });
-
-      renderSites(allSites);
-
-      if (allSites.length > 0) {
-        const bounds = L.latLngBounds(allSites.map((s) => [s.lat, s.lon]));
-        map.fitBounds(bounds, { padding: [40, 40], maxZoom: 14 });
-      }
-    }
-
-    function renderSites(sites) {
-      const listEl = document.getElementById("siteList");
-      listEl.innerHTML = "";
-
-      Object.values(markers).forEach((m) => map.removeLayer(m));
-
-      sites.forEach((site) => {
-        const p18 = site.photos_2018 || [];
-        const p23 = site.photos_2023 || [];
-        const p26 = site.photos_2026 || [];
-        const yearsCount =
-          (p18.length > 0 ? 1 : 0) +
-          (p23.length > 0 ? 1 : 0) +
-          (p26.length > 0 ? 1 : 0);
-
-        const color =
-          yearsCount === 3 ? "#22c55e" : yearsCount === 2 ? "#38bdf8" : "#eab308";
-
-        const marker = L.circleMarker([site.lat, site.lon], {
-          radius: 7,
-          fillColor: color,
-          color: "#fff",
-          weight: 1.5,
-          fillOpacity: 0.9,
-        }).addTo(map);
-
-        marker.bindTooltip(
-          `${site.site_id} (${p18.length} / ${p23.length} / ${p26.length})`
-        );
-        marker.on("click", () => selectSite(site));
-        markers[site.site_id] = marker;
-
-        const pill18 = `<span class="pill ${p18.length > 0 ? "active-18" : ""}">18</span>`;
-        const pill23 = `<span class="pill ${p23.length > 0 ? "active-23" : ""}">23</span>`;
-        const pill26 = `<span class="pill ${p26.length > 0 ? "active-26" : ""}">26</span>`;
-
-        const item = document.createElement("div");
-        item.className = "site-item";
-        item.dataset.id = site.site_id;
-        item.innerHTML = `
-          <div>
-            <div>${site.site_id}</div>
-            <div class="site-meta">${site.island}</div>
-          </div>
-          <div class="pills" title="Photos: 2018 (${p18.length}), 2023 (${p23.length}), 2026 (${p26.length})">
-            ${pill18}${pill23}${pill26}
-          </div>
-        `;
-        item.addEventListener("click", () => {
-          selectSite(site);
-          map.flyTo([site.lat, site.lon], 15, { duration: 0.6 });
-        });
-        listEl.appendChild(item);
-      });
-    }
-
-    function selectSite(site) {
-      document.querySelectorAll(".site-item").forEach((el) => {
-        el.classList.toggle("active", el.dataset.id === site.site_id);
-      });
-
-      document.getElementById("selectedTitle").textContent = `${site.site_id} — ${site.island}`;
-      document.getElementById("selectedStats").textContent =
-        `${site.lat.toFixed(5)}, ${site.lon.toFixed(5)}`;
-
-      renderPhotoGrid("grid2018", "count2018", site.photos_2018 || []);
-      renderPhotoGrid("grid2023", "count2023", site.photos_2023 || []);
-      renderPhotoGrid("grid2026", "count2026", site.photos_2026 || []);
-    }
-
-    function renderPhotoGrid(gridId, countId, urls) {
-      const grid = document.getElementById(gridId);
-      document.getElementById(countId).textContent = `${urls.length} photo(s)`;
-      if (!urls.length) {
-        grid.innerHTML = `<div class="empty-msg">No photos found for this year.</div>`;
-        return;
-      }
-      grid.innerHTML = urls
-        .map(
-          (url) =>
-            `<a href="${url}" target="_blank" rel="noopener"><img src="${url}" loading="lazy" alt="Site photo" /></a>`
-        )
-        .join("");
-    }
-
-    function applyFilters() {
-      const q = document.getElementById("searchInput").value.toLowerCase();
-      const isl = document.getElementById("islandFilter").value;
-      const req18 = document.getElementById("filter2018").checked;
-      const req23 = document.getElementById("filter2023").checked;
-      const req26 = document.getElementById("filter2026").checked;
-
-      const filtered = allSites.filter((s) => {
-        const matchesText = s.site_id.toLowerCase().includes(q);
-        const matchesIsland = isl === "ALL" || s.island === isl;
-        const matches18 = !req18 || (s.photos_2018?.length || 0) > 0;
-        const matches23 = !req23 || (s.photos_2023?.length || 0) > 0;
-        const matches26 = !req26 || (s.photos_2026?.length || 0) > 0;
-        return matchesText && matchesIsland && matches18 && matches23 && matches26;
-      });
-      renderSites(filtered);
-    }
-
-    document.getElementById("searchInput").addEventListener("input", applyFilters);
-    document.getElementById("islandFilter").addEventListener("change", applyFilters);
-    document.getElementById("filter2018").addEventListener("change", applyFilters);
-    document.getElementById("filter2023").addEventListener("change", applyFilters);
-    document.getElementById("filter2026").addEventListener("change", applyFilters);
-
-    init();
-  </script>
+  <script src="app.js"></script>
 </body>
 </html>

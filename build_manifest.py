@@ -5,119 +5,147 @@ import urllib.request
 from google.cloud import storage
 
 BUCKET_NAME = "nmfs_odp_pifsc"
-BASE_2018 = "PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2018_FIXED_photos/Site_photos/"
-BASE_2023 = "PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2023_FIXED_photos/Site_photos/"
-BASE_2026 = "PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/"
-PUBLIC_URL_BASE = f"https://storage.googleapis.com/{BUCKET_NAME}/"
+PUBLIC_BASE = f"https://storage.googleapis.com/{BUCKET_NAME}"
 
-# Raw GitHub CSV URL
-GITHUB_CSV_URL = (
+CSV_URL = (
     "https://raw.githubusercontent.com/LoriLuers-PIFSC/esd-occ-sitemap/"
     "main/_data/FY26%20AS%20PRIA%20Fixed%20Sites.csv"
 )
 
+PHOTO_PREFIXES = {
+    "2018": "PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2018_FIXED_photos/Site_photos/",
+    "2023": "PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2023_FIXED_photos/Site_photos/",
+    "2026": "PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Site_Photos/",
+}
 
-def pick_col(row, candidates):
-    """Case-insensitive lookup for the first matching column name."""
-    lower_map = {k.strip().lower(): v for k, v in row.items() if k is not None}
-    for name in candidates:
-        val = lower_map.get(name.lower())
-        if val not in (None, ""):
-            return val.strip()
-    return None
+ORTHO_PREFIXES = {
+    "2018": "PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2018_FIXED_photos/Orthomosaic_DEM/",
+    "2023": "PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2023_FIXED_photos/Orthomosaic_DEM/",
+    "2026": "PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Orthomosaic_DEM/",
+}
 
 
-def load_metadata_from_github(url):
-    """Downloads the CSV from GitHub and parses site coordinates."""
-    print(f"Fetching site metadata from:\n  {url}")
-    req = urllib.request.Request(url, headers={"User-Agent": "python-manifest-builder"})
-    with urllib.request.urlopen(req) as resp:
-        text = resp.read().decode("utf-8-sig")  # handles BOM if present
+def load_sites_from_csv():
+    with urllib.request.urlopen(CSV_URL) as resp:
+        text = resp.read().decode("utf-8-sig")
 
     reader = csv.DictReader(io.StringIO(text))
-    print("Detected CSV columns:", reader.fieldnames)
+    sites = {}
 
-    metadata = {}
     for row in reader:
-        site_id = pick_col(row, ["occ_siteid", "site_id", "site", "siteid", "occ_site", "name"])
-        lat = pick_col(row, ["lat", "latitude", "y", "dd_lat"])
-        lon = pick_col(row, ["lon", "long", "longitude", "x", "dd_lon"])
-        island = pick_col(row, ["island", "region", "atoll", "location"]) or "Unknown"
-
-        if not site_id or not lat or not lon:
+        site_id = (row.get("OCC_SITEID") or "").strip()
+        if not site_id:
             continue
-
         try:
-            metadata[site_id] = {
-                "lat": float(lat),
-                "lon": float(lon),
-                "island": island,
-            }
-        except ValueError:
+            lat = float(row["LATITUDE"])
+            lon = float(row["LONGITUDE"])
+        except (KeyError, TypeError, ValueError):
             continue
 
-    print(f"Loaded coordinates for {len(metadata)} sites.")
-    return metadata
+        sites[site_id] = {
+            "site_id": site_id,
+            "island": (row.get("LOCATION") or "Unknown").strip(),
+            "lat": lat,
+            "lon": lon,
+            "photos_2018": [],
+            "photos_2023": [],
+            "photos_2026": [],
+            "orthos_2018": [],
+            "orthos_2023": [],
+            "orthos_2026": [],
+        }
+
+    return sites
 
 
-def get_photos_by_site(client, prefix):
-    site_photos = {}
-    blobs = client.list_blobs(BUCKET_NAME, prefix=prefix)
-    for blob in blobs:
-        if blob.name.endswith("/") or not blob.name.lower().endswith(
-            (".jpg", ".jpeg", ".png", ".webp")
-        ):
-            continue
-        rel_path = blob.name[len(prefix) :]
-        parts = rel_path.split("/")
-        if len(parts) < 2:
-            continue
-        site_name = parts[0]
-        url = f"{PUBLIC_URL_BASE}{blob.name}"
-        site_photos.setdefault(site_name, []).append(url)
-    return site_photos
+def scan_photos(client, sites):
+    for year, prefix in PHOTO_PREFIXES.items():
+        key = f"photos_{year}"
+        print(f"Scanning {year} site photos...")
+        count = 0
+
+        for blob in client.list_blobs(BUCKET_NAME, prefix=prefix):
+            name = blob.name
+            if not name.lower().endswith((".jpg", ".jpeg", ".png")):
+                continue
+
+            rel = name[len(prefix):]
+            parts = rel.split("/")
+            if len(parts) < 2:
+                continue
+
+            site_id = parts[0]
+            if site_id in sites:
+                sites[site_id][key].append(f"{PUBLIC_BASE}/{name}")
+                count += 1
+
+        print(f"  -> Found {count} photo(s) for {year}")
 
 
-def build_manifest():
-    metadata = load_metadata_from_github(GITHUB_CSV_URL)
+def scan_orthos(client, sites):
+    for year, prefix in ORTHO_PREFIXES.items():
+        key = f"orthos_{year}"
+        print(f"Scanning {year} orthomosaics...")
+        by_site = {}  # site_id -> { base_name: { "thumb": ..., "tif": ... } }
+
+        for blob in client.list_blobs(BUCKET_NAME, prefix=prefix):
+            name = blob.name
+            lower = name.lower()
+            rel = name[len(prefix):]
+            parts = rel.split("/")
+            if len(parts) < 2:
+                continue
+
+            site_id = parts[0]
+            if site_id not in sites:
+                continue
+
+            filename = parts[-1]
+            url = f"{PUBLIC_BASE}/{name}"
+
+            if lower.endswith("_thumb.png"):
+                base = filename[: -len("_thumb.png")]
+                by_site.setdefault(site_id, {}).setdefault(base, {})["thumb"] = url
+            elif lower.endswith((".tif", ".tiff")):
+                base = filename.rsplit(".", 1)[0]
+                by_site.setdefault(site_id, {}).setdefault(base, {})["tif"] = url
+
+        count = 0
+        for site_id, entries in by_site.items():
+            for base in sorted(entries.keys()):
+                entry = entries[base]
+                # Only add items that have a browser-friendly thumbnail
+                if "thumb" in entry:
+                    sites[site_id][key].append({
+                        "thumb": entry["thumb"],
+                        "tif": entry.get("tif", ""),
+                    })
+                    count += 1
+
+        print(f"  -> Found {count} ortho thumbnail(s) for {year}")
+
+
+def main():
+    sites = load_sites_from_csv()
+    print(f"Loaded {len(sites)} fixed sites from CSV.")
 
     client = storage.Client()
-    print("Scanning 2018 photos...")
-    photos_2018 = get_photos_by_site(client, BASE_2018)
-    print("Scanning 2023 photos...")
-    photos_2023 = get_photos_by_site(client, BASE_2023)
-    print("Scanning 2026 photos...")
-    photos_2026 = get_photos_by_site(client, BASE_2026)
+    scan_photos(client, sites)
+    scan_orthos(client, sites)
 
-    all_sites = sorted(set(photos_2018.keys()) | set(photos_2023.keys()) | set(photos_2026.keys()))
-    manifest = []
-    missing_coords = []
-
-    for site in all_sites:
-        if site not in metadata:
-            missing_coords.append(site)
-            continue
-
-        meta = metadata[site]
-        manifest.append(
-            {
-                "site_id": site,
-                "island": meta["island"],
-                "lat": meta["lat"],
-                "lon": meta["lon"],
-                "photos_2018": sorted(photos_2018.get(site, [])),
-                "photos_2023": sorted(photos_2023.get(site, [])),
-                "photos_2026": sorted(photos_2026.get(site, [])),
-            }
-        )
+    # Sort deterministically for clean git diffs
+    output = []
+    for site_id in sorted(sites.keys()):
+        s = sites[site_id]
+        for k in ("photos_2018", "photos_2023", "photos_2026"):
+            s[k].sort()
+        output.append(s)
 
     with open("sites.json", "w", encoding="utf-8") as f:
-        json.dump(manifest, f, indent=2)
+        json.dump(output, f, indent=2)
 
-    print(f"Done! Wrote {len(manifest)} mapped sites to sites.json.")
-    if missing_coords:
-        print(f"Note: {len(missing_coords)} photo folder(s) had no match in CSV: {missing_coords[:10]}")
+    print(f"\nWrote sites.json with {len(output)} sites.")
 
 
 if __name__ == "__main__":
-    build_manifest()
+    main()
