@@ -266,6 +266,7 @@ function applyFilters() {
   const req18 = document.getElementById("filter2018").checked;
   const req23 = document.getElementById("filter2023").checked;
   const req26 = document.getElementById("filter2026").checked;
+  const reqMultiOrtho = document.getElementById("filterMultiOrtho").checked;
 
   const filtered = allSites.filter((s) => {
     const matchesText = s.site_id.toLowerCase().includes(q);
@@ -273,7 +274,13 @@ function applyFilters() {
     const matches18 = !req18 || (s.photos_2018?.length || 0) > 0;
     const matches23 = !req23 || (s.photos_2023?.length || 0) > 0;
     const matches26 = !req26 || (s.photos_2026?.length || 0) > 0;
-    return matchesText && matchesIsland && matches18 && matches23 && matches26;
+    const orthoYears =
+    ((s.orthos_2018?.length || 0) > 0 ? 1 : 0) +
+    ((s.orthos_2023?.length || 0) > 0 ? 1 : 0) +
+    ((s.orthos_2026?.length || 0) > 0 ? 1 : 0);
+    const matchesMultiOrtho = !reqMultiOrtho || orthoYears >= 2;
+
+    return matchesText && matchesIsland && matches18 && matches23 && matches26 && matchesMultiOrtho;
   });
   renderSites(filtered);
 }
@@ -333,5 +340,6 @@ document.getElementById("islandFilter").addEventListener("change", applyFilters)
 document.getElementById("filter2018").addEventListener("change", applyFilters);
 document.getElementById("filter2023").addEventListener("change", applyFilters);
 document.getElementById("filter2026").addEventListener("change", applyFilters);
+document.getElementById("filterMultiOrtho").addEventListener("change", applyFilters);
 
 init();
