@@ -1,7 +1,7 @@
 from google.cloud import storage
 
 BUCKET_NAME = "nmfs_odp_pifsc"
-PREFIX = "PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2018_FIXED_photos/Site_photos/"
+PREFIX = "PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2023_FIXED_photos/Site_photos/"
 
 client = storage.Client()
 bucket = client.bucket(BUCKET_NAME)

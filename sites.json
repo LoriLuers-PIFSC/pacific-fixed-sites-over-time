@@ -164,7 +164,12 @@
         "tif": "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2023_FIXED_photos/Orthomosaic_DEM/OCC-BAK-008/2023_OCC-BAK-008_mos.tif"
       }
     ],
-    "orthos_2026": []
+    "orthos_2026": [
+      {
+        "thumb": "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Orthomosaic_DEM/OCC-BAK-008/2026_OCC-BAK-008_mos_thumb.png",
+        "tif": "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Orthomosaic_DEM/OCC-BAK-008/2026_OCC-BAK-008_mos.tif"
+      }
+    ]
   },
   {
     "site_id": "OCC-BAK-009",
@@ -270,7 +275,12 @@
     ],
     "orthos_2018": [],
     "orthos_2023": [],
-    "orthos_2026": []
+    "orthos_2026": [
+      {
+        "thumb": "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Orthomosaic_DEM/OCC-HOW-001/2026_OCC-HOW-001_mos_thumb.png",
+        "tif": "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Orthomosaic_DEM/OCC-HOW-001/2026_OCC-HOW-001_mos.tif"
+      }
+    ]
   },
   {
     "site_id": "OCC-HOW-002",
@@ -363,7 +373,12 @@
         "tif": "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2023_FIXED_photos/Orthomosaic_DEM/OCC-HOW-005/2023_OCC-HOW-005_mos.tif"
       }
     ],
-    "orthos_2026": []
+    "orthos_2026": [
+      {
+        "thumb": "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Orthomosaic_DEM/OCC-HOW-005/2026_OCC-HOW-005_mos_thumb.png",
+        "tif": "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Orthomosaic_DEM/OCC-HOW-005/2026_OCC-HOW-005_mos.tif"
+      }
+    ]
   },
   {
     "site_id": "OCC-HOW-006",
@@ -445,7 +460,12 @@
     ],
     "orthos_2018": [],
     "orthos_2023": [],
-    "orthos_2026": []
+    "orthos_2026": [
+      {
+        "thumb": "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Orthomosaic_DEM/OCC-HOW-009/2026_OCC-HOW-009_mos_thumb.png",
+        "tif": "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Orthomosaic_DEM/OCC-HOW-009/2026_OCC-HOW-009_mos.tif"
+      }
+    ]
   },
   {
     "site_id": "OCC-JAR-001",
@@ -469,7 +489,12 @@
     ],
     "orthos_2018": [],
     "orthos_2023": [],
-    "orthos_2026": []
+    "orthos_2026": [
+      {
+        "thumb": "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Orthomosaic_DEM/OCC-JAR-001/2026_OCC-JAR-001_mos_thumb.png",
+        "tif": "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Orthomosaic_DEM/OCC-JAR-001/2026_OCC-JAR-001_mos.tif"
+      }
+    ]
   },
   {
     "site_id": "OCC-JAR-002",
@@ -649,7 +674,12 @@
     "photos_2026": [],
     "orthos_2018": [],
     "orthos_2023": [],
-    "orthos_2026": []
+    "orthos_2026": [
+      {
+        "thumb": "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Orthomosaic_DEM/OCC-JAR-011/2026_OCC-JAR-011_mos_thumb.png",
+        "tif": "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Orthomosaic_DEM/OCC-JAR-011/2026_OCC-JAR-011_mos.tif"
+      }
+    ]
   },
   {
     "site_id": "OCC-JAR-012",
@@ -683,7 +713,12 @@
     ],
     "orthos_2018": [],
     "orthos_2023": [],
-    "orthos_2026": []
+    "orthos_2026": [
+      {
+        "thumb": "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Orthomosaic_DEM/OCC-JAR-013/2026_OCC-JAR-013_mos_thumb.png",
+        "tif": "https://storage.googleapis.com/nmfs_odp_pifsc/PIFSC/ESD/ARP/Fixed_Sites_Projects/occ_map_maker/PRIA_ASRAMP2026_FIXED_photos/Orthomosaic_DEM/OCC-JAR-013/2026_OCC-JAR-013_mos.tif"
+      }
+    ]
   },
   {
     "site_id": "OCC-JAR-014",
